@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+        }
+        .card {
+            background-color: rgba(33, 37, 41, 0.9); 
+            border: 1px solid #444;
+        }
+        
+        .bg-darker-custom {
+            background-color: #1F1F1F !important;
+            color: white !important;
+        }
+        .bg-darker-custom tr, 
+        .bg-darker-custom th, 
+        .bg-darker-custom td {
+            background-color: transparent !important;
+            color: white !important;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-transparent border-bottom border-secondary">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Luis Clarence</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">About Me</a></li>
+                    <li class="nav-item"><a class="nav-link" href="personal.html">Personal Space</a></li>
+                    <li class="nav-item"><a class="nav-link" href="portfolio.html">Bootstrap Showcase</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-9">
+                <div class="card shadow text-white">
+                    
+                    <div class="card-header bg-darker-custom border-0 py-3">
+                        <h3 class="mb-0">Profile Information</h3>
+                    </div>
+
+                    <hr class="m-0" style="border-color: #444;">
+
+                    <div class="card-body p-4">
+                        <div class="row align-items-center">
+                            <div class="col-md-4 text-center mb-4 mb-md-0"></div>
+                                <img src="https://scontent.fcrk1-5.fna.fbcdn.net/v/t39.30808-6/560106632_793035113367685_1706528346086328145_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeHgIxBt0h_C00GfhXI_f4R_QEf_yql9cjhAR__KqX1yOIVHwSCLVl8-gY_ZNc8bouKVIZY5oH79OKZ_e4RwNkYn&_nc_ohc=akMRR-iD15kQ7kNvwHZQoqE&_nc_oc=AdlxUb72wTTTG_4W1CNzAmM5lPsoFWQ7goYklLy8GVhMA8uEQzEZ4VozHjlELMYnB2Y&_nc_zt=23&_nc_ht=scontent.fcrk1-5.fna&_nc_gid=_F1_C7jM_xV32oq8GzZGHA&oh=00_AfiMGSDudEnUTSaMNtEUx6iB6Vm9zcvwc2tdspzPqfVSeA&oe=6924C9AB" class="rounded-circle img-fluid border border-3 border-primary shadow" alt="Profile">
+                            </div>
+                            <div class="col-md-8">
+                                <table class="table table-borderless mb-0">
+                                    
+                                    <tbody class="bg-darker-custom rounded-4 d-block p-3">
+                                        <tr><th style="width: 130px;">Name:</th><td>Luis Clarence G. Alipio III</td></tr>
+                                        <tr><th>Age:</th><td>19</td></tr>
+                                        <tr><th>Date of Birth:</th><td>January 5, 2006</td></tr>
+                                        <tr><th>Gender:</th><td>Male</td></tr>
+                                        <tr><th>Nationality:</th><td>Filipino</td></tr>
+                                        <tr><th>Civil Status:</th><td>Single</td></tr>
+                                        <tr><th>Address:</th><td>Villanueva Bautista, Pangasinan</td></tr>
+                                        <tr><th>Phone:</th><td>09777317121</td></tr>
+                                        <tr><th>Email:</th><td>alipioluis26@gmail.com</td></tr>
+                                    </tbody>
+
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
